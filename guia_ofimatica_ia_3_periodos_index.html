@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Guía Ofimática & IA — 3 Periodos</title>
+<meta name="description" content="Guía educativa: Word e IA; Excel; Presentadores gráficos y creación de páginas con Gemini. Organizado en 3 periodos." />
+<meta name="author" content="Proyecto educativo" />
+<!--
+  Archivo: index.html
+  Proyecto: Guía Ofimática & IA — 3 Periodos
+  Instrucciones: Reemplaza las imágenes en /images/ y actualiza la bibliografía en la sección correspondiente.
+  Contiene: contenido educativo para cada periodo, prompts AI para generar imágenes y pasos de despliegue.
+-->
+<style>
+  :root{
+    --bg:#f6f8fb; --card:#ffffff; --accent:#0f62fe; --text:#0d1b2a;
+    --muted:#596275; --radius:12px; --maxw:1040px; --gap:16px;
+  }
+  html,body{height:100%; margin:0; font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; color:var(--text); background:var(--bg);}
+  .container{max-width:var(--maxw); margin:0 auto; padding:28px;}
+  header{position:sticky; top:0; background:linear-gradient(180deg, rgba(255,255,255,0.96), rgba(255,255,255,0.9)); border-bottom:1px solid #e6e9ef; z-index:10;}
+  .navwrap{display:flex; align-items:center; justify-content:space-between; gap:12px; padding:12px 24px;}
+  .brand{font-weight:700; color:var(--accent); font-size:1.05rem}
+  nav a{margin-left:14px; text-decoration:none; color:var(--text); font-weight:600; font-size:0.95rem}
+  .hero{padding:26px 0}
+  .hero h1{margin:0; font-size:1.8rem}
+  .hero p{color:var(--muted); margin-top:8px}
+  section.card{background:var(--card); padding:18px; border-radius:var(--radius); box-shadow:0 6px 18px rgba(20,20,50,0.04); margin:18px 0}
+  h2{margin-top:0}
+  .grid{display:grid; grid-template-columns:1fr; gap:12px}
+  .sub{padding:12px; border-left:4px solid #e9eefc; background:#fcfeff; border-radius:8px}
+  .kbd{background:#f2f4fb; padding:8px; border-radius:6px; display:inline-block; font-family:monospace}
+  footer{color:var(--muted); font-size:0.9rem; padding:18px 0}
+  pre{white-space:pre-wrap}
+  @media(min-width:900px){ .grid{grid-template-columns:repeat(2, 1fr)} .hero h1{font-size:2.2rem} }
+  /* accesibilidad */
+  a:focus, button:focus{outline:3px solid rgba(15,98,254,0.18); outline-offset:2px}
+</style>
+</head>
+<body>
+<header>
+  <div class="navwrap container" role="navigation" aria-label="Principal">
+    <div class="brand">Guía Ofimática & IA — 3 Periodos</div>
+    <nav aria-label="Menú principal">
+      <a href="#inicio">Inicio</a>
+      <a href="#periodo1">Período 1</a>
+      <a href="#periodo2">Período 2</a>
+      <a href="#periodo3">Período 3</a>
+      <a href="#bibliografia">Bibliografía</a>
+    </nav>
+  </div>
+</header>
+<main class="container">
+  <section id="inicio" class="hero">
+    <h1>Guía práctica: Word, Excel y Presentadores Gráficos con IA</h1>
+    <section id="portada" style="text-align:center; padding:60px 20px; background:#f4f4f4; border-radius:20px; margin-bottom:40px;">
+  <h1 style="font-size:2.5rem; margin-bottom:10px;">Omar Emanuel Hau Teh</h1>
+  <h2 style="font-size:1.8rem; margin-bottom:20px;">Taller de Computación</h2>
+  <p style="font-size:1.2rem; max-width:800px; margin:auto; margin-bottom:30px;">
+    En este sitio encontrarás una guía completa organizada en tres periodos que abordan: Word, Inteligencia Artificial, Excel, presentadores gráficos y creación de páginas web. Todo diseñado para facilitar tu aprendizaje académico paso a paso.
+  </p>
+  <section id="portada" style="position: relative; padding: 80px 20px; text-align: center; background: linear-gradient(rgba(15,98,254,0.6), rgba(15,98,254,0.6)), url('https://via.placeholder.com/1400x600?text=Universidad+del+Caribe'); background-size: cover; background-position: center; color: white; border-radius: 20px; margin-bottom: 40px; overflow: hidden;">
+  <div class="portada-contenido" style="opacity: 0; animation: fadeIn 2s forwards 0.5s;">
+    <h1 style="font-size: 3rem; margin-bottom: 10px;">Omar Emanuel Hau Teh</h1>
+    <h2 style="font-size: 1.8rem; margin-bottom: 20px;">Taller de Computación</h2>
+    <p style="font-size: 1.2rem; max-width: 800px; margin: auto; margin-bottom: 30px;">
+      En este sitio encontrarás una guía completa organizada en tres periodos que abordan Word, Inteligencia Artificial, Excel, presentadores gráficos y creación de páginas web. Todo diseñado para facilitar tu aprendizaje académico paso a paso.
+    </p>
+    <img src="https://seeklogo.com/images/U/universidad-del-caribe-cancun-logo-145729A3C7-seeklogo.com.png" alt="Logo Universidad del Caribe" style="width: 200px; border-radius: 8px; opacity: 0; animation: fadeIn 2s forwards 1.5s;">
+  </div>
+</section>
+<style>
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+</style>
+<p>Proyecto organizado en tres periodos. Cada periodo contiene definiciones, pasos prácticos, ejemplos y buenas prácticas para uso académico y profesional. Esta versión está lista para desplegar en GitHub Pages o editar en un IDE local.</p>
+  </section>
+
+  <!-- PERIODO 1 -->
+  <section id="periodo1" class="card" aria-labelledby="p1title">
+    <h2 id="p1title">Período 1 — Word e Inteligencia Artificial</h2>
+    <div class="grid">
+      <article class="sub" id="p1-portadas">
+        <h3>Inserción de portadas</h3>
+        <p>La inserción de portadas en Microsoft Word permite crear una primera página con diseño profesional que resume título, autor, fecha y otros metadatos. Word incluye plantillas prediseñadas que pueden adaptarse al estilo institucional o académico.</p>
+        <ol>
+          <li>Paso 1: Ir a <span class="kbd">Insertar → Portada</span> y elegir un diseño.</li>
+          <li>Paso 2: Editar campos (título, subtítulo, autor, fecha) directamente en la portada.</li>
+          <li>Paso 3: Guardar como plantilla si se requiere consistencia entre documentos: <span class="kbd">Archivo → Guardar como → Plantilla (.dotx)</span>.</li>
+        </ol>
+        <p><strong>Ejemplo:</strong> Crear una portada con el logo de la institución y datos del curso para un trabajo de investigación.</p>
+        <p><em>Buenas prácticas:</em> Mantener tipografías legibles, no saturar con texto y usar el logo en formato PNG con fondo transparente.</p>
+      </article>
+
+      <article class="sub" id="p1-saltos">
+        <h3>Saltos de sección (orientación, encabezados y pies)</h3>
+        <p>Los saltos de sección dividen un documento en áreas independientes para aplicar formato distinto (por ejemplo, orientación horizontal para una tabla amplia) y permitir encabezados/pies distintos en cada sección.</p>
+        <ol>
+          <li>Paso 1: Coloca el cursor donde deseas iniciar la nueva sección.</li>
+          <li>Paso 2: <span class="kbd">Diseño de página → Saltos → Página siguiente</span> (o <span class="kbd">Insertar → Saltos → Sección</span> en versiones antiguas).</li>
+          <li>Paso 3: Desvincula encabezado o pie de la sección anterior: en la vista de encabezado activa <span class="kbd">Vincular al anterior</span> para quitar.</li>
+          <li>Paso 4: Cambia la orientación o márgenes en la nueva sección: <span class="kbd">Diseño → Orientación</span>.</li>
+        </ol>
+        <p><strong>Ejemplo:</strong> Usar orientación horizontal en una sección que contiene un diagrama grande sin afectar el resto del documento.</p>
+        <p><em>Errores comunes:</em> olvidar desmarcar "Vincular al anterior" y ver que encabezados se repiten; romper numeración de páginas sin planificar.</p>
+      </article>
+
+      <article class="sub" id="p1-toc">
+        <h3>Tabla de contenido y tabla de ilustraciones</h3>
+        <p>La tabla de contenido (TOC) se genera automáticamente a partir de estilos (Título 1, Título 2...). La tabla de ilustraciones lista figuras/tables que tengan títulos (Insertar → Título).</p>
+        <ol>
+          <li>Paso 1: Aplicar estilos de título coherentes (<span class="kbd">Inicio → Estilos → Título 1/2</span>).</li>
+          <li>Paso 2: Insertar TOC: <span class="kbd">Referencias → Tabla de contenido → Automática</span>.</li>
+          <li>Paso 3: Para la tabla de ilustraciones use <span class="kbd">Referencias → Insertar título</span> en cada figura y luego <span class="kbd">Referencias → Insertar tabla de ilustraciones</span>.</li>
+        </ol>
+        <p><strong>Ejemplo:</strong> Documento académico con capítulos (Título 1) y subsecciones (Título 2), TOC actualizado antes de enviar la versión final.</p>
+        <p><em>Buena práctica:</em> Actualizar la TOC con <span class="kbd">Actualizar tabla</span> tras cambios.</p>
+      </article>
+
+      <article class="sub" id="p1-indice-notas">
+        <h3>Índice y notas al pie</h3>
+        <p>El índice (índice analítico) agrupa entradas marcadas manualmente para facilitar búsqueda de términos. Las notas al pie ofrecen aclaraciones o referencias sin interrumpir el flujo del texto.</p>
+        <ol>
+          <li>Paso 1: Para índice: seleccionar término → <span class="kbd">Referencias → Marcar entrada</span>.</li>
+          <li>Paso 2: Insertar índice: <span class="kbd">Referencias → Insertar índice</span>.</li>
+          <li>Paso 3: Insertar nota al pie: colocar cursor → <span class="kbd">Referencias → Insertar nota al pie</span>.</li>
+        </ol>
+        <p><strong>Ejemplo:</strong> Marcar palabras clave como "tablas dinámicas" para incluirlas en el índice al final del libro.</p>
+      </article>
+
+      <article class="sub" id="p1-biblio">
+        <h3>Bibliografía y administración de fuentes</h3>
+        <p>Word incluye un administrador de fuentes que permite registrar referencias (autor, título, año) y citarlas en el texto; puede generar bibliografías en diferentes estilos (APA, MLA, Chicago).</p>
+        <ol>
+          <li>Paso 1: <span class="kbd">Referencias → Administrar fuentes</span> y agregar una nueva fuente.</li>
+          <li>Paso 2: Insertar cita en texto: <span class="kbd">Referencias → Insertar cita</span>.</li>
+          <li>Paso 3: Generar bibliografía: <span class="kbd">Referencias → Bibliografía → Estilo</span>.</li>
+        </ol>
+        <p><strong>Buena práctica:</strong> Mantener una biblioteca de fuentes compartida para proyectos de equipo y verificar el estilo requerido por la institución.</p>
+      </article>
+
+      <article class="sub" id="p1-mailmerge">
+        <h3>Combinación de correspondencia (Mail Merge)</h3>
+        <p>La combinación de correspondencia automatiza cartas, etiquetas y correos personalizados usando una fuente de datos (Excel o base de datos). Es ideal para envíos masivos y correspondencia institucional.</p>
+        <ol>
+          <li>Paso 1: Preparar origen de datos (Excel) con encabezados claros.</li>
+          <li>Paso 2: <span class="kbd">Correspondencia → Iniciar combinación de correspondencia → Seleccionar tipo</span>.</li>
+          <li>Paso 3: Insertar campos de combinación (<span class="kbd">Insertar campo combinado</span>) y finalizar combinando a documentos o imprimiendo.</li>
+        </ol>
+        <p><strong>Ejemplo:</strong> Carta personalizada para estudiantes con nombre, matrícula y programa extraídos de una hoja de cálculo.</p>
+      </article>
+
+      <article class="sub" id="p1-ia">
+        <h3>Inteligencia Artificial: creación de prompts y uso en Word</h3>
+        <p>La ingeniería de prompts implica redactar instrucciones precisas para que una IA (p. ej. Gemini o ChatGPT) genere contenido útil: resúmenes, tablas, propuestas de diseño o redacción mejorada que luego se pueden incorporar en Word.</p>
+        <ol>
+          <li>Paso 1: Definir objetivo y formato deseado (resumen, lista de pasos, plantilla).</li>
+          <li>Paso 2: Incluir contexto breve y ejemplos si los hay. Ej.: "Resume en 3 párrafos y crea una TOC".</li>
+          <li>Paso 3: Pedir formato de salida (Markdown, HTML, texto plano) para pegado directo en Word.</li>
+        </ol>
+        <p><strong>Prompt ejemplo:</strong> <pre>"Eres un asistente académico. Resume este texto en 3 párrafos y genera una tabla de contenido con 5 apartados."</pre></p>
+        <p><em>Uso en Word:</em> usar la IA para generar borradores, mejorar redacción y luego aplicar estilos, TOC y referencias en Word.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- PERIODO 2 -->
+  <section id="periodo2" class="card" aria-labelledby="p2title">
+    <h2 id="p2title">Período 2 — Excel</h2>
+    <div class="grid">
+      <article class="sub" id="p2-formulas">
+        <h3>Fórmulas y funciones</h3>
+        <p>Excel es una herramienta basada en fórmulas (SUMA, PROMEDIO, SI, BUSCARV/XLOOKUP) que permiten calcular y transformar datos. Las funciones pueden anidarse para resolver problemas complejos.</p>
+        <ol>
+          <li>Paso 1: Usar referencias absolutas (<span class="kbd">$A$1</span>) y relativas (<span class="kbd">A1</span>) según se necesite.</li>
+          <li>Paso 2: Empezar fórmulas con el signo <span class="kbd">=</span> y comprobar errores con el asistente de fórmulas.</li>
+          <li>Paso 3: Usar nombres de rango para fórmulas legibles: <span class="kbd">Fórmulas → Definir nombre</span>.</li>
+        </ol>
+        <p><strong>Ejemplo:</strong> Calcular comisión: <span class="kbd">=SI(B2>1000;B2*0.05;B2*0.03)</span>.</p>
+      </article>
+
+      <article class="sub" id="p2-validacion">
+        <h3>Validación de datos</h3>
+        <p>La validación controla qué datos pueden introducirse (listas desplegables, restricciones numéricas o textos). Es clave para mantener integridad en bases de datos simples.</p>
+        <ol>
+          <li>Paso 1: Seleccionar celdas → <span class="kbd">Datos → Validación de datos</span>.</li>
+          <li>Paso 2: Elegir tipo (lista, número entero, fecha) y definir rango o fórmula.</li>
+          <li>Paso 3: Usar fórmulas avanzadas (INDIRECTO) para listas dependientes.</li>
+        </ol>
+        <p><strong>Ejemplo:</strong> Lista de estado: <span class="kbd">"Pendiente,En proceso,Terminado"</span> como origen de lista.</p>
+      </article>
+
+      <article class="sub" id="p2-graficas">
+        <h3>Gráficas</h3>
+        <p>Las gráficas visualizan tendencias: líneas (series de tiempo), barras (comparativas) y pastel (proporciones). Deben ser claras, con ejes etiquetados y leyenda cuando aplique.</p>
+        <ol>
+          <li>Paso 1: Seleccionar datos → <span class="kbd">Insertar → Gráfica</span>.</li>
+          <li>Paso 2: Elegir tipo y ajustar ejes/títulos en el panel de formato.</li>
+          <li>Paso 3: Para dashboards, usar gráficos dinámicos vinculados a tablas dinámicas.</li>
+        </ol>
+        <p><strong>Ejemplo:</strong> Gráfica de ventas mensuales por producto (línea para tendencia, barras para comparación por categoría).</p>
+      </article>
+
+      <article class="sub" id="p2-pivots">
+        <h3>Tablas dinámicas</h3>
+        <p>Una tabla dinámica resume grandes volúmenes de datos permitiendo agrupar, filtrar y calcular valores agregados (suma, promedio, conteo). Es fundamental para análisis exploratorio rápido.</p>
+        <ol>
+          <li>Paso 1: Seleccionar rango → <span class="kbd">Insertar → Tabla dinámica</span>.</li>
+          <li>Paso 2: Arrastrar campos a Filas, Columnas, Valores y Filtros.</li>
+          <li>Paso 3: Usar campos calculados y agrupar fechas cuando convenga.</li>
+        </ol>
+        <p><strong>Ejemplo:</strong> Resumir ventas por mes y por región, mostrando subtotal por región y filtro por año.</p>
+        <p><em>Buena práctica:</em> mantener la base de datos limpia (sin filas vacías) y usar tablas (Ctrl+T) para que los pivots actualicen correctamente.</p>
+      </article>
+
+      <article class="sub" id="p2-subtotales">
+        <h3>Subtotales</h3>
+        <p>La función de subtotales (Datos → Subtotales) permite agregar cálculos automáticos cuando los datos están ordenados por una clave (por ejemplo, categoría).</p>
+        <ol>
+          <li>Paso 1: Ordenar los datos por la columna deseada.</li>
+          <li>Paso 2: <span class="kbd">Datos → Subtotales</span> y escoger función (SUMA, PROMEDIO).</li>
+          <li>Paso 3: Expandir/colapsar grupos según niveles para ver subtotales y totales generales.</li>
+        </ol>
+      </article>
+    </div>
+  </section>
+
+  <!-- PERIODO 3 -->
+  <section id="periodo3" class="card" aria-labelledby="p3title">
+    <h2 id="p3title">Período 3 — Presentadores gráficos y creación de páginas web</h2>
+    <div class="grid">
+      <article class="sub" id="p3-presentadores">
+        <h3>Presentadores gráficos</h3>
+        <p>Los presentadores gráficos son herramientas destinadas a crear diapositivas y presentaciones visuales. Pueden ser software tradicional o plataformas en la nube que ofrecen plantillas y opciones de animación.</p>
+        <ol>
+          <li>Paso 1: Elegir la plantilla adecuada según la audiencia (académica, divulgativa, ejecutiva).</li>
+          <li>Paso 2: Sintetizar la información: una idea por diapositiva, uso de viñetas y gráficos.</li>
+          <li>Paso 3: Revisar accesibilidad (contraste, tamaño de letra mínimo 18px, texto alternativo en imágenes).</li>
+        </ol>
+        <p><strong>Ejemplo:</strong> Presentación de 10 diapositivas: introducción, objetivo, metodología, resultados (3 diapositivas), conclusiones y preguntas.</p>
+      </article>
+
+      <article class="sub" id="p3-presentadores-ia">
+        <h3>Presentadores gráficos con IA</h3>
+        <p>Las herramientas de presentación asistidas por IA generan automáticamente diapositivas a partir de texto, sugieren diseños, extraen imágenes y pueden producir notas del presentador. Reducen tiempo de preparación y mejoran coherencia visual.</p>
+        <ol>
+          <li>Paso 1: Proporcionar un guion o texto base: título, puntos clave y datos.</li>
+          <li>Paso 2: Pedir a la IA un storyboard (lista de diapositivas con objetivo de cada una).</li>
+          <li>Paso 3: Ajustar diseño y corregir contenido generado (IA no siempre acierta en detalles técnicos).</li>
+        </ol>
+        <p><strong>Ejemplo de prompt para IA:</strong> <pre>"Genera 10 diapositivas sobre 'Tablas dinámicas en Excel' con título, 3 puntos por diapositiva y notas del presentador (50–70 palabras)."</pre></p>
+      </article>
+
+      <article class="sub" id="p3-gemini">
+        <h3>Creación de páginas web mediante Gemini</h3>
+        <p>Modelos como Gemini pueden generar estructura HTML, sugerir estilos y contenido a partir de prompts. Para obtener buenos resultados es necesario proveer: estructura deseada, ejemplos de estilo y contenido por sección.</p>
+        <ol>
+          <li>Paso 1: Definir claramente la estructura (single-page, multi-page) y contenido de cada sección.</li>
+          <li>Paso 2: Pedir código HTML/CSS responsive y marcar dónde se insertarán imágenes y recursos.</li>
+          <li>Paso 3: Probar el código localmente, ajustar estilos y desplegar en GitHub Pages o Netlify.</li>
+        </ol>
+        <p><strong>Prompt ejemplo para generar la web:</strong>
+        <pre>"Crea una página web responsive de una sola página que explique: Word (portadas, saltos de sección...), Excel (tablas dinámicas...) y Presentadores gráficos con IA. Incluye menú de navegación, secciones, y estilo moderno."</pre>
+        </p>
+        <p><em>Consejo:</em> solicita a Gemini el código HTML/CSS y luego pide que reemplace marcadores con contenido final (o pásale el contenido en Markdown para conversión automática).</p>
+      </article>
+
+      <article class="sub" id="p3-resources" style="grid-column:1 / -1">
+        <h3>Prompts y recursos para imágenes</h3>
+        <p>Debajo tienes prompts listos para generar imágenes con un modelo de imágenes (Stable Diffusion / DALL·E / Imagen). Úsalos tal cual y ajusta la paleta o estilo si lo deseas.</p>
+        <ol>
+          <li><strong>Portada profesional (Word):</strong> "Horizontal 16:9, mockup de portada de documento profesional, minimalista, tipografía sans-serif, logo institucional en esquina, paleta azul y blanco, estilo flat + textura sutil, alta resolución".</li>
+          <li><strong>Saltos de sección (diagrama):</strong> "Infografía horizontal que muestre un documento dividido en secciones, flechas indicando 'Vincular al anterior' on/off, estilo vectorial, colores suaves".</li>
+          <li><strong>Tabla de contenido (infografía):</strong> "Ilustración 16:9 que explique cómo aplicar estilos y generar TOC en Word, pasos numerados, iconos representativos".</li>
+          <li><strong>Validación de datos (Excel):</strong> "Panel ilustrado de una celda con lista desplegable y opciones dependientes, estilo educativo, moderno".</li>
+          <li><strong>Tablas dinámicas (gráfica):</strong> "Visual que muestre una tabla con campos arrastrados a filas/columnas/valores, estilo isométrico".</li>
+          <li><strong>Presentador IA:</strong> "Persona trabajando con interfaz de IA que genera diapositivas automáticamente, estilo semi-realista".</li>
+          <li><strong>Mockup web Gemini:</strong> "Vista de pantalla con código HTML a la izquierda y mockup de página a la derecha, estilo developer-friendly".</li>
+          <li><strong>Iconos por período:</strong> "Conjunto de 3 iconos: documento (Word), hoja de cálculo (Excel), diapositiva/página (Presentador), estilo minimal, paleta coherente".</li>
+        </ol>
+      </article>
+    </div>
+  </section>
+
+  <section id="bibliografia" class="card" aria-labelledby="bibtitle">
+    <h2 id="bibtitle">Bibliografía y fuentes</h2>
+    <p>Fuentes generales y sugeridas para ampliar (actualiza con enlaces y datos concretos según tu contexto):</p>
+    <ul>
+      <li>Documentación oficial de Microsoft Word y Excel (support.microsoft.com).</li>
+      <li>Guías y tutoriales universitarios sobre ofimática.</li>
+      <li>Artículos y entradas sobre ingeniería de prompts y aplicaciones de IA en ofimática (2023–2025).</li>
+    </ul>
+    <p><strong>Nota:</strong> Reemplaza estas referencias por enlaces concretos si necesitas entregables con citas formales.</p>
+  </section>
+
+  <footer>
+    <div>© 2025 — Guía creada con asistencia de IA. Edítala y publícala según tus necesidades.</div>
+    <div style="margin-top:8px; font-size:0.9rem; color:var(--muted)">Siguiente paso sugerido: descargar este archivo como <span class="kbd">index.html</span>, añadir la carpeta <span class="kbd">/images</span> con tus imágenes y desplegar en GitHub Pages.</div>
+  </footer>
+</main>
+</body>
+</html>
